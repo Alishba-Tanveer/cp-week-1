@@ -52,7 +52,7 @@ const range = (n) => Array.from({ length: n }, (_, i) => i);
 const rangeStartEnd = (start, end) =>
   Array.from({ length: end - start }, (_, i) => start + i);
 
-console.log("===== Problem 3 ======");
+console.log("====================== Problem 3 =================");
 console.log("problem 3.a range output:----", range(4));
 console.log("problem 3.b empty range:----", range(0));
 console.log("problem 3 deeper range (start-end):----", rangeStartEnd(5, 10));
@@ -76,7 +76,7 @@ const groupCount = (items, keyFn) =>
     return acc;
   }, {});
 
-console.log("===== Problem 4 ======");
+console.log("=============== Problem 4 ===============================");
 console.log(
   "Result of groupBy:",
   groupBy(["a", "bb", "cc"], (s) => String(s.length))
@@ -113,7 +113,7 @@ const itemsP5 = [
   { userId: 202, role: "guest", name: "Tariq" }
 ];
 
-console.log("===== Problem 5 ======");
+console.log("======================= Problem 5 ==========================");
 console.log("problem 5 unique items:----", uniqueBy(itemsP5, (x) => x.userId));
 console.log("Is unique array length 2?", uniqueBy(itemsP5, (x) => x.userId).length === 2);
 console.log("Problem 5 Deeper (keep last):-------", uniqueByLast(itemsP5, (x) => x.userId));
@@ -133,7 +133,7 @@ const originalArrP6 = [
 ];
 Object.freeze(originalArrP6);
 
-console.log("========= problem 6 =========");
+console.log("========= =================problem 6 =============================");
 console.log("new sorted array:", sortByThenBy(originalArrP6, "priority", "points"));
 console.log("old original array:", originalArrP6);
 console.log("");
@@ -150,7 +150,7 @@ const chunk = (arr, size) => {
   }, []);
 };
 
-console.log("========= problem 7 =========");
+console.log("======================== problem 7 =========");
 console.log("Chunked array output:", chunk([1, 2, 3, 4, 5], 2));
 console.log("Empty chunk output:", chunk([], 3));
 console.log("");
@@ -163,7 +163,7 @@ const pipe = (...fns) => (x) => fns.reduce((v, f) => f(v), x);
 // DEEPER: compose (right-to-left)
 const compose = (...fns) => (x) => fns.reduceRight((v, f) => f(v), x);
 
-console.log("========= problem 8 =========");
+console.log("======================= problem 8 =========");
 console.log("Result of pipe calculation:", pipe((x) => x * 3, (x) => x + 5)(2)); // (2 * 3) + 5 = 11
 console.log("Result of compose calculation:", compose((x) => x * 3, (x) => x + 5)(2)); // (2 + 5) * 3 = 21
 console.log("");
